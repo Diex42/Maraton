@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg-main: #F3F4F6;
+  --color-surface: #FFFFFF;
+  
+  /* Primary - Marka Mavisi */
+  --color-primary-50: #E5F5FD;
+  --color-primary-500: #009DE0;
+  --color-primary-600: #007BB5;
+  
+  /* Secondary - Kurumsal Koyu Mavi */
+  --color-secondary-500: #005B82;
+  --color-secondary-900: #00334E;
+  
+  /* Aksiyon ve Anlam (Semantic) Renkleri */
+  --color-success-50: #ECFDF5;
+  --color-success-500: #10B981;
+  --color-success-600: #059669;
+  --color-danger-500: #EF4444;
+  --color-warning-500: #F59E0B;
+  
+  /* Metin ve Sınır (Border) Renkleri */
+  --color-border: #E5E7EB;
+  --color-text-muted: #6B7280;
+  --color-text-main: #1F2937;
+
+  --font-heading: "Barlow", sans-serif;
+  --font-text: "Inter", sans-serif;
+}
+
+/* globals.css veya index.css dosyasının en altına eklenecek */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%); /* İçeriği 2 kez kopyalayacağımız için %50 kayması kusursuz döngü sağlar */
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
